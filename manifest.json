@@ -1,0 +1,14 @@
+{
+  "id": "/al-haqq-pos-portal/",
+  "name": "AL-HAQQ BOOKS & STATIONERY STORE",
+  "short_name": "Al-Haqq POS",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "logo.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
